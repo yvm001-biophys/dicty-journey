@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#051b23"><title>ディクティの旅</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="sky"></div><canvas id="view"></canvas><canvas id="ink"></canvas><div id="shade"></div>
+<header><button id="home" aria-label="タイトルへ"><svg width="36" height="36" viewBox="0 0 40 40"><path d="M4 23C2 11 11 14 15 7S32 2 32 12S42 24 32 32 7 38 4 23Z" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="20" cy="20" r="6" fill="currentColor"/><circle cx="28" cy="12" r="2" fill="currentColor"/></svg> ディクティ<span>の旅</span></button>
+<div class="row"><button id="inspect" title="観察モード" class="round" aria-label="観察モード"><svg viewBox="0 0 24 24" width="22" stroke="currentColor" stroke-width="1.7" fill="none"><path d="M3 7h4l2-3h6l2 3h4v13H3Z"/><circle cx="12" cy="13" r="4"/></svg></button><button id="audio" class="round" aria-label="サウンド切替" title="サウンド"></button><button class="round" id="guide" aria-label="遊び方">？</button></div></header>
+<main id="intro">
+<div class="eyebrow"><i></i> 細胞性粘菌の一生</div>
+<h1>ディクティの旅</h1>
+<p>ひとつの細胞から、ひとつの群れへ。<br>小さな森で、命をつなぐ冒険が始まる。</p>
+<button class="cta" id="go"><span>▶</span> 旅を始める</button>
+</main>
+<section id="select"><div class="line">STAGE SELECT <i></i><span>ステージ選択</span></div><nav></nav></section>
+<section id="game" hidden>
+<div class="status"><div><label id="chapter"></label><h2 id="name"></h2></div><div id="score"></div></div>
+<div class="bar"><span id="fill"></span></div>
+<div id="tip"></div>
+<div id="dock">
+<div id="opts"><select id="level" aria-label="レベル"></select><label id="ratioWrap">柄細胞　<input type="range" id="ratio" min="5" max="50" step="5" value="20"> <b id="num"></b></label></div>
+<div class="row"><button id="retry" title="やり直す">↻ やり直す</button><button id="camera">視点切替</button><button id="special"></button></div></div>
+</section>
+<dialog id="modal"><label id="tag"></label><h2 id="mtitle"></h2><strong id="mscore"></strong><p id="body"></p><small id="note"></small><button id="ok" class="cta"></button><button id="again">もう一度あそぶ</button><button id="back">ステージ選択へ</button></dialog>
+<aside id="observe" hidden><span>観察モード　·　ドラッグで回転</span><button id="minus" aria-label="縮小">−</button><button id="plus" aria-label="拡大">＋</button><button id="return">戻る</button></aside><div id="pad" hidden></div><div id="loading">ディクティの旅<br><small>森の中へ…</small></div>
+<script type="module" src="game.js"></script></body></html>
